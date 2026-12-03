@@ -1,0 +1,26 @@
+.sitio-chat{position:fixed;z-index:950;left:16px;bottom:16px;font-family:var(--font-body),sans-serif}
+.sitio-chat [hidden]{display:none!important}
+.sitio-chat__fab{display:flex;min-height:56px;align-items:center;gap:10px;padding:0 20px;border:0;border-radius:99px;color:#fff;background:#23282d;box-shadow:0 14px 44px rgba(0,0,0,.35);font-weight:700;cursor:pointer}
+.sitio-chat.is-open .sitio-chat__fab{display:none}
+.sitio-chat__panel{display:flex;position:fixed;left:22px;bottom:22px;width:400px;height:min(640px,calc(100dvh - 44px));flex-direction:column;overflow:hidden;border:1px solid rgba(9,11,14,.2);border-radius:22px;color:#171a17;background:#f4f5f2;box-shadow:0 30px 90px rgba(0,0,0,.4)}
+.sitio-chat__header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;color:#fff;background:#090b0e}
+.sitio-chat__header strong{display:block;font:600 1.1rem/1.2 var(--font-display),sans-serif}
+.sitio-chat__header span{color:#c4f82a;font-size:.85rem}
+.sitio-chat__close{display:grid;width:44px;height:44px;place-items:center;border:0;border-radius:50%;color:#fff;background:#23282d;cursor:pointer}
+.sitio-chat__log{display:flex;flex:1;flex-direction:column;gap:10px;padding:18px;overflow-y:auto;overscroll-behavior:contain}
+.sitio-chat__msg{max-width:88%;padding:11px 15px;border-radius:17px 17px 17px 4px;background:#fff;font-size:1rem;line-height:1.45;overflow-wrap:anywhere}
+.sitio-chat__msg p+p{margin-top:8px}
+.sitio-chat__msg--user{align-self:flex-end;border-radius:17px 17px 4px;background:#c4f82a}
+.sitio-chat__msg a,.sitio-chat__msg p a:not(.button){color:#3d6000;font-weight:600;text-decoration:underline}
+.sitio-chat__typing{display:flex;gap:5px}.sitio-chat__typing i{width:8px;height:8px;border-radius:50%;background:#7d857b;animation:chat-dot 1s infinite alternate}.sitio-chat__typing i:nth-child(2){animation-delay:.2s}.sitio-chat__typing i:nth-child(3){animation-delay:.4s}
+@keyframes chat-dot{to{opacity:.2}}
+.sitio-chat__chips{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 12px}
+.sitio-chat__chip{min-height:42px;padding:7px 14px;border:1px solid #7d857b;border-radius:99px;color:#171a17;background:#fff;font-size:.92rem;cursor:pointer}
+.sitio-chat__form{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #d5d9d1;background:#fff}
+.sitio-chat__input{min-width:0;flex:1;min-height:48px;padding:0 14px;border:1px solid #7d857b;border-radius:12px;color:#171a17;background:#fff;font-size:16px}
+.sitio-chat__send{display:grid;width:48px;place-items:center;border:0;border-radius:12px;color:#c4f82a;background:#090b0e;cursor:pointer}.sitio-chat__send:disabled{opacity:.5}
+.sitio-chat__note{padding:0 16px 12px;color:#4c5548;background:#fff;font-size:.8rem;line-height:1.35}
+.sitio-chat :focus-visible{outline:3px solid #5c8a00;outline-offset:2px}
+@media(max-width:700px){.sitio-chat.is-open{z-index:1100}.sitio-chat{left:12px;bottom:16px}.sitio-chat__panel{top:var(--rc-top,0);left:0;bottom:auto;width:100%;height:var(--rc-vh,100dvh);border:0;border-radius:0}.sitio-chat__note{padding-bottom:calc(12px + var(--rc-safe,env(safe-area-inset-bottom)))}.sitio-chat-lock body{overflow:hidden}}
+@media(max-width:440px){.sitio-chat__fab-label{max-width:120px;text-align:left;line-height:1.15;font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){.sitio-chat__typing i{animation:none}}

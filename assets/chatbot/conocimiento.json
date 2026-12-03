@@ -1,0 +1,168 @@
+[
+{
+"k": [
+"hola",
+"buenas",
+"buen dia"
+],
+"r": "¡Hola! Contame qué necesita tu localidad: atender vecinos, comunicar mejor u ordenar el trabajo."
+},
+{
+"k": [
+"emergencia",
+"urgencia",
+"incendio"
+],
+"r": "Si es una emergencia, llamá ahora al 911 o al 107. Yo solo respondo sobre civIQ."
+},
+{
+"k": [
+"prensa",
+"placa",
+"aviso",
+"redes",
+"comunic",
+"diseñ"
+],
+"r": "Con civIQ Placas, tu empleado sube una foto, carga un texto y sale la placa. Está en desarrollo y podés probarla: https://mkultra666.github.io/civiq-v3/comunicar/"
+},
+{
+"k": [
+"vecino",
+"pregunt",
+"consult",
+"atencion",
+"asistente"
+],
+"r": "civIQ Vecinos es un asistente que contesta las preguntas de los vecinos a cualquier hora: https://mkultra666.github.io/civiq-v3/atender/"
+},
+{
+"k": [
+"inteligencia artificial",
+"ia"
+],
+"r": "Usamos inteligencia artificial para responder consultas y ahorrar tareas. Siempre decide una persona: https://mkultra666.github.io/civiq-v3/atender/"
+},
+{
+"k": [
+"web",
+"pagina",
+"sitio"
+],
+"r": "civIQ Web es la página de tu municipio: noticias, trámites, horarios y teléfonos: https://mkultra666.github.io/civiq-v3/comunicar/"
+},
+{
+"k": [
+"turis",
+"visitante",
+"alojamiento"
+],
+"r": "civIQ Turismo responde a los visitantes las 24 horas: https://mkultra666.github.io/civiq-v3/atender/"
+},
+{
+"k": [
+"radio",
+"emisora"
+],
+"r": "civIQ Radio pasa música y avisos a la hora que elegís. Ya funciona: https://mkultra666.github.io/civiq-v3/comunicar/"
+},
+{
+"k": [
+"capacit",
+"taller",
+"curso"
+],
+"r": "Damos talleres prácticos, presenciales o virtuales: https://mkultra666.github.io/civiq-v3/capacitaciones/"
+},
+{
+"k": [
+"agua",
+"tanque"
+],
+"r": "Podemos hacer un sistema para organizar el agua: turnos, avisos, nivel del tanque y pérdidas: https://mkultra666.github.io/civiq-v3/gestionar/"
+},
+{
+"k": [
+"reclamo",
+"bache",
+"tramite",
+"formulario",
+"papel",
+"tarea",
+"sistema",
+"camino",
+"idea"
+],
+"r": "Hacemos sistemas a la medida de tu localidad para ordenar pedidos, trámites y papeles: https://mkultra666.github.io/civiq-v3/gestionar/"
+},
+{
+"k": [
+"precio",
+"cuesta",
+"cuanto sale",
+"presupuesto",
+"costo",
+"plan"
+],
+"r": "Hay precios referenciales para orientarte. El valor final depende de tu localidad: https://mkultra666.github.io/civiq-v3/precios/"
+},
+{
+"k": [
+"chico",
+"chica",
+"habitante",
+"pueblo",
+"comuna"
+],
+"r": "Sí, trabajamos para comunas muy chicas. Podés empezar por una sola herramienta: https://mkultra666.github.io/civiq-v3/comunas/"
+},
+{
+"k": [
+"ciudad",
+"licitacion",
+"integra"
+],
+"r": "Tenemos una página para ciudades medianas y grandes: https://mkultra666.github.io/civiq-v3/ciudades/"
+},
+{
+"k": [
+"segur",
+"datos",
+"privac",
+"ley",
+"factura",
+"concejo",
+"contrat"
+],
+"r": "Acá contamos cómo tratamos los datos y la contratación: https://mkultra666.github.io/civiq-v3/confianza/"
+},
+{
+"k": [
+"contact",
+"whatsapp",
+"telefono",
+"mail",
+"hablar",
+"reunion"
+],
+"r": "Escribinos por WhatsApp: https://wa.me/5493546523934"
+},
+{
+"k": [
+"quienes son",
+"que es civiq",
+"que hace civiq",
+"fundador",
+"donde estan"
+],
+"r": "civIQ hace tecnología para municipios y comunas. Conocenos: https://mkultra666.github.io/civiq-v3/nosotros/"
+},
+{
+"k": [
+"gracias",
+"genial",
+"perfecto"
+],
+"r": "¡De nada! Para avanzar, escribinos por WhatsApp: https://wa.me/5493546523934"
+}
+]
